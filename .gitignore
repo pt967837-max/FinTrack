@@ -1,0 +1,17 @@
+# Database
+finance.db
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.vscode/
+
+# Generated charts
+*.png
