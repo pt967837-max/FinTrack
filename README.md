@@ -64,3 +64,14 @@ FinTrack uses SQLite to store transactions and budget information. The database 
 ## Author
 
 Developed as a Python portfolio project.
+
+## Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Transaction History
+![Transaction History](screenshots/transactions.png)
+
+### Analytics
+![Analytics](screenshots/analytics.png)
